@@ -1,0 +1,21 @@
+/* Contact.css */
+
+.contact-container {
+  min-height: 100vh; /* poore screen height ke liye */
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center; /* center vertically */
+  background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1470&q=");
+  background-size: cover; /* poora area cover kare */
+  background-position: center;
+  padding: 50px 20px;
+}
+
+.contact-form {
+  background-color: rgba(241, 236, 236, 0.91); /* form ke peeche halki transparency */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  max-width: 600px;
+  width: 100%;
+}

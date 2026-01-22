@@ -1,0 +1,15 @@
+.animation{
+animation-name: fade;
+animation-duration: 2s;
+animation-delay: 1s;
+animation-fill-mode: both;
+animation-direction: alternate;
+ani
+
+}
+@keyframes fade{
+0%{opacity: 0;}
+
+100%{opacity: 1;}
+
+}
